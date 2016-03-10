@@ -6,4 +6,4 @@ The graphics need to be redrawn. We could use Javascript for the graphics, and t
 
 Things like the ["present value visual calculator"](http://www.daviddfriedman.com/Living_Paper/Program_Descriptions/program_descriptions.htm) could also be implemented this way.
 
-Technology: ideally we would use an existing library, but programming one, at least for plots, should not be difficult. In that case, it should follow the look and feel of some popular package ([ggplot2](http://docs.ggplot2.org/current/)?) so that other static graphics could be generated that match the look.
+**Technology:** ideally we would use an existing library, but programming one, at least for plots, should not be difficult. In that case, it should follow the look and feel of some popular package ([ggplot2](http://docs.ggplot2.org/current/)?) so that other static graphics could be generated that match the look.
