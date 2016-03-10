@@ -4,9 +4,9 @@ The games are not meant to be playable for long, but to be a complement and to m
 
 Current Progress:
 
-1. [Elasticity]
-2. [Hansa]
-3. [Supermarket]
-4. [Arbritrage]
+1. [Elasticity](Elasticity)
+2. [Hansa](Hansa)
+3. [Supermarket](Supermarket)
+4. [Arbritrage](Arbritrage)
 
 Our mailing list: [price-theory@googlegroups.com](https://groups.google.com/d/forum/price-theory). **Join up!**
