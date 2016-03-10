@@ -8,5 +8,6 @@ Current Progress:
 2. [Hansa](Hansa)
 3. [Supermarket](Supermarket)
 4. [Arbritrage](Arbritrage)
+5. [Dynamic Graphics](Dynamic Graphics)
 
 Our mailing list: [price-theory@googlegroups.com](https://groups.google.com/d/forum/price-theory). **Join up!**
