@@ -7,7 +7,10 @@ I have implemented the idea in a triangular fashion, though it is not clear it m
 
 It probably makes little sense to the version in the form of a list as in the original David D. Friedman's version because it looks more threatening, though I didn't quite understand how it is supposed to work.
 
-Possible improvements:
+Progress:
 
-* 4 commodities (as discussed above)
-* change whatever is traded: currency and the commodities involved
+- [x] three commodities and two prices between
+- [ ] on mouse hover, zoom arrow
+- [ ] 4 commodities (as discussed above)
+- [ ] trade other things: currencies, and other commodities
+- [ ] change prices at each click, or after a few clicks (?)
