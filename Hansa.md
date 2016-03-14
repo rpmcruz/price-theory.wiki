@@ -9,5 +9,7 @@ The rules of original are not clear, but our implementation seems to simplify it
 
 Some in-depth discussion is required. Some possible ideas:
 
-* support more commodities: this makes it more complicated though
-* map should be rethought as this was a first draft: we possibly want to base in the original Hanseatic league
+- [x] initial version that has all the basic elements, and the underneath economic and math groundwork
+- [ ] support more commodities: this makes it more complicated though
+- [ ] map should be rethought as this was a first draft: we possibly want to base in the original Hanseatic league
+- [ ] think the design through to make the game more appealing
