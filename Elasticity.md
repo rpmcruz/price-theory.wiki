@@ -13,7 +13,7 @@ In our implementation the concept was simplified:
 Progress:
 
 - [x] show price points and table at the side
-- [ ] on mouse hover, zoom arrow
+- [ ] on mouse hover, instead of changing colors, scale line
 - [ ] ask sometimes for the supply curve, not just the demand curve
 - [ ] maximum number of tries, and keep a global score
 - [ ] more exogenous variables, and also more commodities/services (suggestions?)
