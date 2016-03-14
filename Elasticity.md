@@ -10,9 +10,11 @@ In our implementation the concept was simplified:
 * no need to draw lines between points (allow user to click them)
 * no need to directly specify exogenous variables
 
-Possible improvements:
+Progress:
 
-* ask sometimes for the supply curve, not just the demand curve
-* maximum number of tries, and keep a global score
-* more exogenous variables and commodities/services
-* we probably want to get rid of the "new price point" button, and already start with enough points: the score is then given by the previously mentioned global score, rather than subtracted from original points as in the original
+- [x] show price points and table at the side
+- [ ] on mouse hover, zoom arrow
+- [ ] ask sometimes for the supply curve, not just the demand curve
+- [ ] maximum number of tries, and keep a global score
+- [ ] more exogenous variables, and also more commodities/services (suggestions?)
+- [ ] we probably want to get rid of the "new price point" button, and already start with enough points: the score is then given by the previously mentioned global score, rather than subtracted from original points as in the original
