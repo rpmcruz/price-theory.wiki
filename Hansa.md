@@ -1,7 +1,7 @@
-# Hansa (or Hanseatic League)
+# [\[link\]](https://rawgit.com/rpmcruz/price-theory/master/hansa/hansa.html)
 
 * [David's concept](http://www.daviddfriedman.com/Living_Paper/Hansa/hansa_instructions/hansa_instructions.htm)
-* [Our implementation](https://rawgit.com/rpmcruz/price-theory/master/hansa/hansa.html)
+* aka Hanseatic League
 
 Hansa intends to be the first trade-based strategy game where the idea is to find win-win advantageous deals for both nations, as a means to teach comparative advantage. It is the most complex of David D. Friedman's games.
 
