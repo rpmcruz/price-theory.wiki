@@ -1,7 +1,7 @@
-# Supermarket (or Supermarket Seen From Above)
+# [\[link\]](https://rawgit.com/rpmcruz/price-theory/master/supermarket/supermarket.html)
 
 * [David's concept](http://www.daviddfriedman.com/Living_Paper/Program_Descriptions/program_descriptions.htm)
-* [Our implementation](https://rawgit.com/rpmcruz/price-theory/master/supermarket/supermarket.html)
+* aka Supermarket Seen From Above
 
 The point of this "game" is to illustrate the equalization of benefits=costs, by using a search cost scenario. It is not clear that even in the original this point was well illustrated.
 
