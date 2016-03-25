@@ -1,4 +1,4 @@
-# Dynamic Graphics
+# [\[link\]](https://rawgit.com/rpmcruz/price-theory/master/graph/graph.html)
 
 Ultimately and ideally, the point of this effort is to revamp a fresh, 21th century version of David D. Friedman's acclaimed textbook, which [is available online](http://www.daviddfriedman.com/Academic/Price_Theory/PThy_ToC.html).
 
