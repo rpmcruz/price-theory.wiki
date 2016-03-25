@@ -1,7 +1,7 @@
-# Elasticity (or The Invisible World)
+# [\[link\]](https://rawgit.com/rpmcruz/price-theory/master/elasticity/elasticity.html)
 
 * [David's concept](http://www.daviddfriedman.com/Living_Paper/Program_Descriptions/program_descriptions.htm)
-* [Our implementation](https://rawgit.com/rpmcruz/price-theory/master/elasticity/elasticity.html)
+* aka The Invisible World
 
 The idea of The Invisible World is for the user to infer the supply and demand curve based on the original (price, quantity) point and several other points: these points may or may not correspond to the same demand and supply curve depending on a few exogenous variables. The player must tell which variable affects supply, and which affect demand.
 
