@@ -1,4 +1,4 @@
-# [\[link\]](https://rawgit.com/rpmcruz/price-theory/master/supermarket/supermarket.html)
+# [\[link\]](https://rawgit.com/rpmcruz/price-theory/master/supermarket/supermarket.html) [\[old\]](https://rawgit.com/rpmcruz/price-theory/master/supermarket/oldsupermarket.html)
 
 * [David's concept](http://www.daviddfriedman.com/Living_Paper/Program_Descriptions/program_descriptions.htm)
 * aka Supermarket Seen From Above
